@@ -9,6 +9,7 @@
 - **学生端**：青蓝色主题（#00BCD4），清新明亮
 - **教师端**：紫色主题（#673AB7），专业稳重
 - **登录页**：蓝色主题（#1976D2），通用中性
+![学生选课系统](images/StudentCourseSystem.png)
 
 ### 🎯 设计特点
 
@@ -28,6 +29,16 @@
 4. **我的成绩** - 查看各科成绩和平均分
 5. **更新个人信息** - 修改姓名、性别、年龄、电话（学号不可修改）
 6. **退出登录** - 返回登录界面
+<p align="center">
+  <img src="images/student/StudentLog.png" alt="学生登录" width="200"/>
+  <img src="images/student/StudentCenter.png" alt="学生中心" width="200"/>
+  <img src="images/student/StudentCourse.png" alt="我的课程" width="200"/>
+</p>
+<p align="center">
+  <img src="images/student/StudentSelectCourse.png" alt="选课" width="200"/>
+  <img src="images/student/StudentGrade.png" alt="我的成绩" width="200"/>
+  <img src="images/student/StudentInformation.png" alt="个人信息" width="200"/>
+</p>
 
 ### 👨‍🏫 教师端功能
 
@@ -37,6 +48,11 @@
 4. **成绩查询** - 查询学生的各科成绩和平均分
 5. **统计信息** - 查看学生总数、课程总数、各课程选修人数
 6. **退出登录** - 返回登录界面
+<p align="center">
+  <img src="images/teacher/TeacherCenter.png" alt="教师中心" width="200"/>
+  <img src="images/teacher/TeacherManagement.png" alt="学生管理" width="200"/>
+  <img src="images/teacher/TeacherAddStudent.png" alt="添加学生" width="200"/>
+</p>
 
 ### 📦 示例数据
 
