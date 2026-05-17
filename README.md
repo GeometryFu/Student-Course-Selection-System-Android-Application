@@ -9,6 +9,7 @@
 - **学生端**：青蓝色主题（#00BCD4），清新明亮
 - **教师端**：紫色主题（#673AB7），专业稳重
 - **登录页**：蓝色主题（#1976D2），通用中性
+
 ![学生选课系统](images/StudentCourseSystem.png)
 
 ### 🎯 设计特点
@@ -30,14 +31,14 @@
 5. **更新个人信息** - 修改姓名、性别、年龄、电话（学号不可修改）
 6. **退出登录** - 返回登录界面
 <p align="center">
-  <img src="images/student/StudentLog.png" alt="学生登录" width="200"/>
-  <img src="images/student/StudentCenter.png" alt="学生中心" width="200"/>
-  <img src="images/student/StudentCourse.png" alt="我的课程" width="200"/>
+  <img src="images/student/StudentLog.png" alt="学生登录" height="400"/>
+  <img src="images/student/StudentCenter.png" alt="学生中心" height="400"/>
+  <img src="images/student/StudentCourse.png" alt="我的课程" height="400"/>
 </p>
 <p align="center">
-  <img src="images/student/StudentSelectCourse.png" alt="选课" width="200"/>
-  <img src="images/student/StudentGrade.png" alt="我的成绩" width="200"/>
-  <img src="images/student/StudentInformation.png" alt="个人信息" width="200"/>
+  <img src="images/student/StudentSelectCourse.png" alt="选课" height="400"/>
+  <img src="images/student/StudentGrade.png" alt="我的成绩" height="400"/>
+  <img src="images/student/StudentInformation.png" alt="个人信息" height="400"/>
 </p>
 
 ### 👨‍🏫 教师端功能
@@ -49,9 +50,9 @@
 5. **统计信息** - 查看学生总数、课程总数、各课程选修人数
 6. **退出登录** - 返回登录界面
 <p align="center">
-  <img src="images/teacher/TeacherCenter.png" alt="教师中心" width="200"/>
-  <img src="images/teacher/TeacherManagement.png" alt="学生管理" width="200"/>
-  <img src="images/teacher/TeacherAddStudent.png" alt="添加学生" width="200"/>
+  <img src="images/teacher/TeacherCenter.png" alt="教师中心" height="400"/>
+  <img src="images/teacher/TeacherManagement.png" alt="学生管理" height="400"/>
+  <img src="images/teacher/TeacherAddStudent.png" alt="添加学生" height="400"/>
 </p>
 
 ### 📦 示例数据
@@ -85,22 +86,6 @@
 ## 构建说明
 
 ### ⚠️ 网络配置要求
-
-当前系统尝试连接 `127.0.0.1:7897` 代理但失败。您需要：
-
-**方法一：关闭系统代理**
-1. Windows设置 -> 网络和Internet -> 代理
-2. 关闭"使用代理服务器"
-3. 然后重新构建
-
-**方法二：配置正确的代理**
-如果您需要使用代理，请在 `gradle.properties` 中配置正确的代理地址：
-```
-systemProp.http.proxyHost=你的代理地址
-systemProp.http.proxyPort=代理端口
-systemProp.https.proxyHost=你的代理地址
-systemProp.https.proxyPort=代理端口
-```
 
 ### 1. 配置 JDK
 
