@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors - Simplified & Unified -->
+    <color name="primary">#4A90E2</color>
+    <color name="primary_dark">#357ABD</color>
+    <color name="primary_light">#6BA5E7</color>
+    
+    <!-- Accent Color -->
+    <color name="accent">#FF6B6B</color>
+    
+    <!-- Background Colors - Soft & Clean -->
+    <color name="background">#F8F9FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#2C3E50</color>
+    <color name="text_secondary">#7F8C8D</color>
+    <color name="text_hint">#BDC3C7</color>
+    <color name="text_white">#FFFFFF</color>
+    
+    <!-- Status Colors (Used Sparingly) -->
+    <color name="success">#27AE60</color>
+    <color name="warning">#F39C12</color>
+    <color name="error">#E74C3C</color>
+    
+    <!-- Divider & Borders -->
+    <color name="divider">#ECF0F1</color>
+    <color name="border">#E8E8E8</color>
+    
+    <!-- Card Accent Strips -->
+    <color name="card_accent_blue">#4A90E2</color>
+    <color name="card_accent_green">#27AE60</color>
+    <color name="card_accent_orange">#F39C12</color>
+    <color name="card_accent_purple">#9B59B6</color>
+</resources>

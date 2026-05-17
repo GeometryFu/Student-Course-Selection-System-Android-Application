@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@color/primary"
+            android:padding="20dp"
+            android:elevation="4dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🎓 教师管理"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_white" />
+
+            <Button
+                android:id="@+id/btn_logout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="退出"
+                android:textSize="14sp"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp"
+                android:backgroundTint="@color/accent"
+                android:textColor="@color/text_white" />
+
+        </LinearLayout>
+
+        <!-- Teacher Info Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/surface"
+            android:elevation="2dp"
+            android:padding="20dp"
+            android:layout_margin="16dp">
+
+            <TextView
+                android:id="@+id/tv_welcome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="欢迎，教师"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:id="@+id/tv_teacher_info"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="工号: T001"
+                android:textSize="15sp"
+                android:textColor="@color/text_primary" />
+
+        </LinearLayout>
+
+        <!-- Menu Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="管理功能"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Menu Buttons - Unified Color -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <Button
+                android:id="@+id/btn_student_manage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="👥 学生管理"
+                android:textSize="17sp"
+                android:padding="18dp"
+                android:backgroundTint="@color/primary"
+                android:textColor="@color/text_white"
+                android:elevation="2dp"
+                android:layout_marginBottom="12dp" />
+
+            <Button
+                android:id="@+id/btn_course_manage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📚 课程管理"
+                android:textSize="17sp"
+                android:padding="18dp"
+                android:backgroundTint="@color/primary"
+                android:textColor="@color/text_white"
+                android:elevation="2dp"
+                android:layout_marginBottom="12dp" />
+
+            <Button
+                android:id="@+id/btn_enrollment_manage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📝 选课管理"
+                android:textSize="17sp"
+                android:padding="18dp"
+                android:backgroundTint="@color/primary"
+                android:textColor="@color/text_white"
+                android:elevation="2dp"
+                android:layout_marginBottom="12dp" />
+
+            <Button
+                android:id="@+id/btn_grade_query"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📊 成绩查询"
+                android:textSize="17sp"
+                android:padding="18dp"
+                android:backgroundTint="@color/primary"
+                android:textColor="@color/text_white"
+                android:elevation="2dp"
+                android:layout_marginBottom="12dp" />
+
+            <Button
+                android:id="@+id/btn_statistics"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📈 统计信息"
+                android:textSize="17sp"
+                android:padding="18dp"
+                android:backgroundTint="@color/primary"
+                android:textColor="@color/text_white"
+                android:elevation="2dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

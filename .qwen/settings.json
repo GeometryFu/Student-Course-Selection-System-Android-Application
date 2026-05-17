@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gradlew.bat *)",
+      "Bash(\"c:\\program files\\common files\\oracle\\java\\javapath\\java.exe\" *)",
+      "Bash(cmd *)",
+      "Bash(dir *)",
+      "Bash(\"c:\\program files\\java\\latest\\bin\\java.exe\" *)",
+      "Bash(powershell *)",
+      "Bash(d:\\java\\bin\\java.exe *)",
+      "Bash(set *)",
+      "Bash(findstr *)"
+    ]
+  },
+  "$version": 3
+}
